@@ -14,7 +14,7 @@ build:
 sphinx:
   configuration: docs/conf.py
 
-  formats:
+formats:
   - pdf
 
 # Explicitly set the version of Python and its requirements
